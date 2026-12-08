@@ -49,28 +49,6 @@ The repository already contains the images below. These references use the files
 <p align="center">
   <img src="image_20261126_022044.jpg" alt="Palace environment screenshot" width="48%">
   <img src="image_20261126_025039.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_080811.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_081329.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_081451.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_083552.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_083742.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_083831.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_084228.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_085308.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_085428.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261201_090330%20(1).jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261202_002943.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261202_003256.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261202_020747.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261202_021230.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261202_024033-remove-the-wings-please.jpg" alt="Palace character concept" width="48%">
-  <img src="image_20261202_025120-remove-the-wings-please.jpg" alt="Palace character concept" width="48%">
-  <img src="image_20261202_030423.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261202_032626-remove-the-men-from-the-image.jpg" alt="Palace character concept" width="48%">
-  <img src="image_20261202_033311.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261202_034115.jpg" alt="Palace environment screenshot" width="48%">
-  <img src="image_20261202_034501.webp" alt="Palace environment concept" width="48%">
-  <img src="image_20261202_034633.jpg" alt="Palace environment screenshot" width="48%">
   <img src="image_20261202_040404-remove-the-guy-from-the-image-replace-with-a-femae.jpg" alt="Palace character concept" width="48%">
 </p>
 
@@ -100,6 +78,8 @@ The organizational model is intended to support a corporation containing departm
 - Legal and compliance operations
 - Quality assurance and auditing
 
+  <img src="image_20261201_080811.jpg" alt="Palace environment screenshot" width="48%">
+  
 Each department can contain specialized AI workers with their own capabilities, responsibilities, and workflows.
 
 ### CRM — customer relationship management
@@ -174,7 +154,8 @@ CUSTOMER RELATIONSHIP
 ```
 
 Planned service responsibilities include:
-
+<img src="image_20261201_081329.jpg" alt="Palace environment screenshot" width="48%">
+  
 | Component | Responsibility |
 |---|---|
 | `scraper_manager` | Discovery and collection of prospect information |
@@ -213,7 +194,8 @@ Project environments can connect customers, workers, tasks, documentation, and d
 ### Finance and treasury
 
 The intended treasury domain includes revenue and expense tracking, budgets, financial reports, invoices, payment records, profitability analysis, departmental spending, and financial approvals.
-
+<img src="image_20261201_081451.jpg" alt="Palace environment screenshot" width="48%">
+ 
 Agents should not have unrestricted authority over financial operations. Permissions, spending limits, and approval requirements should be enforced independently of an agent's reasoning.
 
 ### Procurement and vendor management
@@ -242,7 +224,8 @@ These are examples of specialized business workflows, not a claim that every wor
 An organization may contain researchers, analysts, administrators, sales and marketing specialists, developers, customer service workers, project coordinators, financial analysts, compliance specialists, QA workers, and supervisory agents.
 
 A task-distribution cycle can follow these steps:
-
+ <img src="image_20261201_083552.jpg" alt="Palace environment screenshot" width="48%">
+ 
 1. Identify the business objective.
 2. Break the objective into actionable work.
 3. Identify the required capabilities.
@@ -272,7 +255,8 @@ The intended integration architecture can connect APIs, databases, email, calend
 ## The autonomous corporation
 
 The larger objective is to connect CRM, marketing, sales, finance, projects, procurement, and customer service through shared organizational infrastructure.
-
+ <img src="image_20261201_083742.jpg" alt="Palace environment screenshot" width="48%">
+  
 ```text
                     CORPORATION
                          |
@@ -313,7 +297,8 @@ A potential business workflow:
 12. The customer relationship and project history remain accessible for future work.
 
 ---
-
+<img src="image_20261201_083831.jpg" alt="Palace environment screenshot" width="48%">
+  
 ## Cognitive infrastructure
 
 Business Palace is also intended as a modular cognitive infrastructure and orchestration layer for LLMs and autonomous agents.
@@ -328,7 +313,8 @@ Autonomous AI systems face several architectural challenges:
 - **Continuity problems:** agents lose track of previous work and decisions.
 - **Scaling complexity:** coordinating more agents, tools, and workflows becomes harder.
 - **Repeated discovery:** agents may rediscover information or repeat completed work.
-
+<img src="image_20261201_084228.jpg" alt="Palace environment screenshot" width="48%">
+ 
 A more capable model does not automatically solve these architectural problems. Agents also need an environment, access to knowledge, continuity, and infrastructure.
 
 ### Core design principles
@@ -376,7 +362,8 @@ Business Palace is conceived as an intermediate infrastructure layer connecting 
 ```
 
 This is a conceptual architecture, not a claim that every integration is currently implemented.
-
+ <img src="image_20261201_085308.jpg" alt="Palace environment screenshot" width="48%">
+  
 ### Architectural separation
 
 - **LLM:** reasoning and language generation.
@@ -396,7 +383,8 @@ This is a conceptual architecture, not a claim that every integration is current
 | Agent infrastructure | Support autonomous agent environments |
 | Continuity | Preserve useful context across tasks |
 | Extensibility | Integrate different models and agent frameworks |
-
+<img src="image_20261201_085428.jpg" alt="Palace environment screenshot" width="48%">
+ 
 ### Multi-agent environments
 
 A larger organization may contain research, development, marketing, administration, analysis, project management, and supervisory agents. Each agent can have specialized responsibilities while operating within a shared information environment.
@@ -424,7 +412,8 @@ A larger organization may contain research, development, marketing, administrati
 ### Integration with existing AI systems
 
 Potential integration environments include:
-
+ <img src="image_20261201_090330%20(1).jpg" alt="Palace environment screenshot" width="48%">
+ 
 | System | Integration purpose |
 |---|---|
 | Hermes Agent | Context and cognitive infrastructure for autonomous agents |
@@ -437,6 +426,7 @@ Potential integration environments include:
 Integrations depend on available interfaces and implementation.
 
 ---
+ <img src="image_20261202_002943.jpg" alt="Palace environment screenshot" width="48%">
 
 ## Installation
 
@@ -464,7 +454,8 @@ The intended integration workflow is:
 Refer to the repository's implementation and configuration files for current setup details.
 
 ## Roadmap
-
+  <img src="image_20261202_003256.jpg" alt="Palace environment screenshot" width="48%">
+ 
 The following is the broader development direction. Update the status markers to match the actual implementation.
 
 - [x] Establish an LLM integration and hook architecture.
@@ -481,7 +472,8 @@ The following is the broader development direction. Update the status markers to
 ## Contributing
 
 Contributions, integrations, architectural suggestions, and experimentation are welcome.
-
+ <img src="image_20261202_020747.jpg" alt="Palace environment screenshot" width="48%">
+ 
 Areas of interest include:
 
 - LLM integration
@@ -499,9 +491,18 @@ Areas of interest include:
 See the repository's `LICENSE` file for licensing terms.
 
 ---
-
+ <img src="image_20261202_021230.jpg" alt="Palace environment screenshot" width="48%">
+  
 ## Final thought
 
 **Not another chatbot. Not another language model. A foundation for interconnected autonomous intelligence.**
 
 Business Palace — give intelligence a place to live.
+<img src="image_20261202_024033-remove-the-wings-please.jpg" alt="Palace character concept" width="48%">
+  <img src="image_20261202_025120-remove-the-wings-please.jpg" alt="Palace character concept" width="48%">
+  <img src="image_20261202_030423.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_032626-remove-the-men-from-the-image.jpg" alt="Palace character concept" width="48%">
+  <img src="image_20261202_033311.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_034115.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_034501.webp" alt="Palace environment concept" width="48%">
+  <img src="image_20261202_034633.jpg" alt="Palace environment screenshot" width="48%">

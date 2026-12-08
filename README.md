@@ -1,50 +1,112 @@
-# 🏢 Business Operating System
+# 🏰 Business Palace
+### Cognitive Infrastructure and Business Operations for Autonomous AI
 
-One of the central applications of Vampire Palace is the creation and operation of autonomous AI-powered businesses.
+<p align="center">
+  <img src="Gothic%20War%20Room%20at%20Dawn.png" alt="Business Palace — Gothic War Room at Dawn" width="100%">
+</p>
 
-Vampire Palace is designed to provide the cognitive and orchestration infrastructure needed to support an organization containing multiple departments, specialized workers, customers, projects, business processes, and operational systems.
+<p align="center">
+  <strong>Give AI agents a world they can remember, understand, and operate within.</strong>
+</p>
 
-The objective is to move beyond individual AI agents completing isolated tasks and toward interconnected AI organizations capable of managing complex business operations.
+<p align="center">
+  <a href="#overview">Overview</a> ·
+  <a href="#visual-tour">Visual tour</a> ·
+  <a href="#business-operating-system">Business operating system</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#roadmap">Roadmap</a>
+</p>
 
-## Corporate Operations
+---
 
-A business requires more than workers completing tasks. It requires an organizational structure, responsibilities, workflows, records, financial oversight, customer relationships, and operational continuity.
+## Overview
 
-Vampire Palace is designed to support these interconnected responsibilities.
+Business Palace is an environment for building and operating interconnected AI-powered organizations. Its architectural direction brings together context orchestration, persistent knowledge, memory integration, specialized workers, business workflows, and external systems.
 
-### Organizational Management
+The goal is to move beyond isolated AI conversations and individual agents completing disconnected tasks. Business Palace is intended to provide the supporting infrastructure through which agents can work within a shared organization, retain useful context, coordinate responsibilities, and contribute to real business operations.
 
-The organizational model supports the concept of an AI corporation with multiple departments and specialized responsibilities.
+It is designed to complement agent runtimes, LLM providers, tools, databases, and graphical interfaces rather than replace them.
 
-Potential organizational divisions include:
+> **Project principle:** an AI agent should not exist only within the boundaries of a conversation. It should have access to knowledge, continuity, context, and an environment in which it can operate.
 
-- Executive management and strategic planning.
-- Corporate administration.
-- Research and business intelligence.
-- Sales and business development.
-- Marketing and advertising.
-- Customer relationship management.
-- Customer service and support.
-- Project management.
-- Development and engineering.
-- Finance and treasury.
-- Procurement and vendor management.
-- Legal and compliance operations.
-- Quality assurance and auditing.
+## Visual tour
+
+The repository already contains the images below. These references use the files in the repository root, so no separate image-hosting service is required.
+
+### The Palace
+
+<p align="center">
+  <img src="Gothic%20War%20Room%20at%20Dawn.png" alt="Gothic War Room at Dawn" width="100%">
+</p>
+
+<p align="center">
+  <img src="2dc70ee0-a7f2-491d-a383-f47c00f80510.png" alt="Business Palace concept image" width="48%">
+  <img src="930875061_4610809402464243_3747864030682405474_n.webp" alt="Business Palace concept image" width="48%">
+</p>
+
+### Screenshots and environment concepts
+
+<p align="center">
+  <img src="image_20261126_022044.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261126_025039.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_080811.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_081329.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_081451.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_083552.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_083742.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_083831.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_084228.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_085308.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_085428.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261201_090330%20(1).jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_002943.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_003256.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_020747.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_021230.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_024033-remove-the-wings-please.jpg" alt="Palace character concept" width="48%">
+  <img src="image_20261202_025120-remove-the-wings-please.jpg" alt="Palace character concept" width="48%">
+  <img src="image_20261202_030423.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_032626-remove-the-men-from-the-image.jpg" alt="Palace character concept" width="48%">
+  <img src="image_20261202_033311.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_034115.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_034501.webp" alt="Palace environment concept" width="48%">
+  <img src="image_20261202_034633.jpg" alt="Palace environment screenshot" width="48%">
+  <img src="image_20261202_040404-remove-the-guy-from-the-image-replace-with-a-femae.jpg" alt="Palace character concept" width="48%">
+</p>
+
+---
+
+## Business operating system
+
+One of the central applications of Business Palace is the creation and operation of autonomous AI-powered businesses.
+
+A business requires more than workers completing tasks. It needs organizational structure, responsibilities, workflows, records, financial oversight, customer relationships, and operational continuity.
+
+### Organizational management
+
+The organizational model is intended to support a corporation containing departments and specialized responsibilities, including:
+
+- Executive management and strategic planning
+- Corporate administration
+- Research and business intelligence
+- Sales and business development
+- Marketing and advertising
+- Customer relationship management
+- Customer service and support
+- Project management
+- Development and engineering
+- Finance and treasury
+- Procurement and vendor management
+- Legal and compliance operations
+- Quality assurance and auditing
 
 Each department can contain specialized AI workers with their own capabilities, responsibilities, and workflows.
 
-The organization can expand without requiring every worker to operate as a general-purpose agent.
+### CRM — customer relationship management
 
-## CRM — Customer Relationship Management
+Customer relationships connect prospects, customers, communications, projects, and business records.
 
-Customer relationships are a fundamental part of an autonomous business.
-
-Vampire Palace's business architecture includes a customer-management concept designed to connect prospects, customers, communications, projects, and business records.
-
-### Customer Lifecycle
-
-The customer lifecycle can be represented as:
+A customer lifecycle can be represented as:
 
 ```text
 Unknown Contact
@@ -53,7 +115,7 @@ Unknown Contact
    Prospect
       |
       v
-   Qualified
+  Qualified
       |
       v
    Engaged
@@ -71,73 +133,20 @@ Unknown Contact
  Former Client
 ```
 
-This provides a structured way to manage relationships throughout the customer lifecycle.
+Customer information can include:
 
-### Customer Intelligence
+- Company information, contacts, and stakeholders
+- Contracts and agreements
+- Projects and deliverables
+- Communications and relationship history
+- Research and company intelligence
+- Support requests
+- Invoices and payment records
+- Associated workers and responsibilities
 
-The intended CRM infrastructure includes:
+### Prospect discovery and lead generation
 
-- Contact discovery.
-- Prospect research.
-- Company intelligence.
-- Contact enrichment.
-- Relationship tracking.
-- Customer histories.
-- Communication records.
-- Sales opportunities.
-- Contract information.
-- Customer projects.
-- Support cases.
-- Invoices and payment records.
-
-### Customer Environments
-
-An important architectural concept is the ability to create dedicated customer environments.
-
-Rather than treating customers as simple database entries, the system can organize customer-related information into interconnected customer spaces.
-
-A customer environment can contain:
-
-- Company information.
-- Contacts and stakeholders.
-- Contracts and agreements.
-- Projects and deliverables.
-- Communications.
-- Research and intelligence.
-- Support requests.
-- Invoices and payment records.
-- Historical activity.
-- Associated workers and responsibilities.
-
-This creates a persistent organizational history around each customer.
-
-## 🔎 Prospect Discovery & Lead Generation
-
-An autonomous business needs to identify potential customers and opportunities.
-
-The business architecture includes a prospect-discovery workflow designed to identify, research, qualify, and organize potential leads.
-
-The proposed discovery infrastructure includes:
-
-- Automated prospect discovery.
-- Web and business intelligence gathering.
-- Company research.
-- Contact identification.
-- Prospect enrichment.
-- Qualification workflows.
-- CRM integration.
-- Human review and approval stages.
-
-The planned service architecture includes:
-
-| Component | Responsibility |
-|---|---|
-| `scraper_manager` | Discovery and collection of prospect information. |
-| `crm_engine` | Managing CRM records and lifecycle information. |
-| `relationship_engine` | Maintaining customer and contact relationships. |
-| `customer_world_builder` | Organizing customer information into dedicated environments. |
-
-The intended workflow is:
+The intended discovery workflow connects research and enrichment to CRM and sales:
 
 ```text
 DISCOVERY
@@ -164,176 +173,75 @@ SALES PIPELINE
 CUSTOMER RELATIONSHIP
 ```
 
-## 📣 Sales, Marketing & Outreach
+Planned service responsibilities include:
 
-The business architecture also accommodates autonomous sales and marketing operations.
+| Component | Responsibility |
+|---|---|
+| `scraper_manager` | Discovery and collection of prospect information |
+| `crm_engine` | CRM records and lifecycle information |
+| `relationship_engine` | Customer and contact relationships |
+| `customer_world_builder` | Dedicated customer environments |
 
-Specialized agents can be assigned to different parts of the commercial process.
+### Sales, marketing, and outreach
 
-### Sales Operations
+Specialized agents can support:
 
-- Prospect qualification.
-- Opportunity tracking.
-- Sales pipeline management.
-- Customer research.
-- Proposal preparation.
-- Follow-up management.
-- Negotiation support.
-- Deal tracking.
-- Customer onboarding.
+**Sales**
+- Prospect qualification and opportunity tracking
+- Sales pipeline management and customer research
+- Proposal preparation and follow-up management
+- Negotiation support, deal tracking, and onboarding
 
-### Marketing Operations
+**Marketing**
+- Market, competitor, and audience research
+- Campaign planning and content production
+- Advertising research and marketing analytics
+- Campaign performance evaluation
 
-- Market research.
-- Competitor intelligence.
-- Audience research.
-- Campaign planning.
-- Content production.
-- Advertising research.
-- Marketing analytics.
-- Campaign performance evaluation.
+**Outreach**
+- Prospect-specific research and communication preparation
+- Follow-up scheduling and relationship management
+- Outreach tracking and response classification
+- Escalation to human operators
 
-### Outreach Operations
+External communications and consequential actions should use explicit permissions and approval controls.
 
-- Prospect-specific outreach research.
-- Communication preparation.
-- Follow-up scheduling.
-- Relationship management.
-- Outreach tracking.
-- Response classification.
-- Escalation to human operators.
+### Project and contract management
 
-External communications and other consequential actions should operate through appropriate permissions and approval controls.
+Project environments can connect customers, workers, tasks, documentation, and deliverables. Records can include objectives, scope, contracts, assignments, milestones, deadlines, deliverables, quality assurance, completion evidence, and project history.
 
-## 📁 Project & Contract Management
+### Finance and treasury
 
-Customers and business relationships frequently generate multiple projects and contractual obligations.
+The intended treasury domain includes revenue and expense tracking, budgets, financial reports, invoices, payment records, profitability analysis, departmental spending, and financial approvals.
 
-Vampire Palace's business architecture is designed to connect projects to their customers, workers, tasks, documentation, and deliverables.
+Agents should not have unrestricted authority over financial operations. Permissions, spending limits, and approval requirements should be enforced independently of an agent's reasoning.
 
-Project environments can organize:
+### Procurement and vendor management
 
-- Project objectives.
-- Scope and requirements.
-- Contracts and agreements.
-- Assigned workers.
-- Task breakdowns.
-- Milestones.
-- Deadlines.
-- Deliverables.
-- Quality assurance.
-- Evidence of completion.
-- Project history.
+Procurement responsibilities include vendor discovery, supplier research, purchase requests, purchase documentation, vendor relationships, contract records, spending approvals, monitoring, and investigation of irregularities.
 
-This allows an organization to maintain continuity between sales, customer onboarding, project execution, and delivery.
+### Compliance, evidence, and business records
 
-## 💰 Finance & Treasury
+Business operations should be traceable. Relevant records include documents, evidence, investigations, compliance materials, audit trails, decision histories, supporting materials, and review and approval records.
 
-Financial oversight is another major business domain.
+### Customer service and dispute resolution
 
-The architecture includes a dedicated treasury concept for organizing financial operations and providing oversight of business activity.
+Customer service can require investigation, document retrieval, procedure lookup, specialist coordination, and resolution. Example workflow areas include:
 
-The intended treasury responsibilities include:
+- Duplicate charge recovery
+- HIPAA privacy complaint OCR portal
+- Procurement fraud reporting
+- Telecom billing dispute recovery
+- Insurance underpayment claims
+- Medical records access requests
 
-- Revenue tracking.
-- Expense tracking.
-- Budget management.
-- Financial reporting.
-- Invoice management.
-- Payment records.
-- Profitability analysis.
-- Departmental spending.
-- Financial approvals.
-- Financial documentation.
-- Business performance monitoring.
+These are examples of specialized business workflows, not a claim that every workflow is already implemented.
 
-A treasury layer is particularly important for autonomous businesses because agents should not have unrestricted authority over financial operations.
+### Autonomous workforce and department operations
 
-Financial permissions, spending limits, and approval requirements should be enforced independently of an agent's reasoning.
+An organization may contain researchers, analysts, administrators, sales and marketing specialists, developers, customer service workers, project coordinators, financial analysts, compliance specialists, QA workers, and supervisory agents.
 
-## 🏭 Procurement & Vendor Management
-
-Businesses depend on external suppliers, services, contractors, and vendors.
-
-The procurement domain is intended to organize:
-
-- Vendor discovery.
-- Supplier research.
-- Procurement requests.
-- Purchase documentation.
-- Vendor relationships.
-- Contract records.
-- Spending approvals.
-- Procurement monitoring.
-- Fraud and irregularity investigation.
-
-Procurement information can be connected to projects, departments, financial records, and evidence.
-
-## ⚖️ Compliance, Evidence & Business Records
-
-An autonomous business must be able to explain what happened, what decisions were made, and what evidence supports its actions.
-
-Vampire Palace's broader architecture includes evidence and documentation as important operational resources.
-
-This includes:
-
-- Document collection.
-- Evidence organization.
-- Business records.
-- Investigation workflows.
-- Compliance-related documentation.
-- Audit trails.
-- Decision histories.
-- Supporting materials.
-- Review and approval records.
-
-The objective is to make business operations traceable rather than relying exclusively on conversational histories.
-
-## 🎧 Customer Service & Dispute Resolution
-
-Customer service is not simply answering questions.
-
-It often involves investigating a problem, retrieving supporting documents, identifying applicable procedures, coordinating specialized workers, and producing a resolution.
-
-The business workflow architecture includes several specialized operational scenarios:
-
-- Duplicate Charge Recovery.
-- HIPAA Privacy Complaint OCR Portal.
-- Procurement Fraud — Federal Reporting.
-- Telecom Billing Dispute Recovery.
-- Insurance Underpayment Claim.
-- Medical Records Access Request.
-
-These represent specialized business workflows within the wider operating environment.
-
-They illustrate how an autonomous organization can organize workers, research, evidence, documentation, and operational processes around specific business problems.
-
-## 🤖 Autonomous Workforce & Department Operations
-
-Vampire Palace is intended to support an organizational environment in which different AI workers specialize in different responsibilities.
-
-Rather than expecting one agent to perform every task, work can be distributed according to capabilities.
-
-An organization can contain:
-
-- Researchers.
-- Analysts.
-- Administrators.
-- Sales specialists.
-- Marketing specialists.
-- Developers.
-- Customer service workers.
-- Project coordinators.
-- Financial analysts.
-- Compliance specialists.
-- Quality assurance workers.
-- Supervisory agents.
-
-### Task Distribution
-
-Business work can be broken down into smaller tasks and routed to suitable workers.
-
-The operational model includes:
+A task-distribution cycle can follow these steps:
 
 1. Identify the business objective.
 2. Break the objective into actionable work.
@@ -343,85 +251,27 @@ The operational model includes:
 6. Record outputs and supporting evidence.
 7. Perform quality assurance.
 8. Escalate problems or approval requirements.
-9. Record completion and update the business state.
+9. Record completion and update business state.
 
-This provides a foundation for scaling an organization through specialized agents rather than increasingly complicated general-purpose prompts.
+### Business workflow and Kanban infrastructure
 
-## 📋 Business Workflow & Kanban Infrastructure
+The associated Hermes business environment describes a persistent business database and card-based dispatch system. The `business.db/cards` concept organizes work as actionable records rather than relying exclusively on conversational instructions.
 
-Business operations require a way to track work independently of individual conversations.
+The wider workflow connects objectives, work cards, job classification, capability matching, worker profiles, execution, delegation, QA, evidence, and completion tracking.
 
-The associated Hermes business environment uses a persistent business database and a card-based dispatch system.
+### Business intelligence and oversight
 
-The `business.db/cards` system provides a foundation for organizing work as actionable records rather than relying exclusively on conversational instructions.
+Operational visibility can include work completed, work awaiting execution, active projects, customer activity, worker assignments, department performance, bottlenecks, outstanding approvals, financial activity, QA results, and audit records.
 
-The wider workflow architecture connects:
+### External business integrations
 
-- Business objectives.
-- Work cards.
-- Job classification.
-- Capability matching.
-- Worker profiles.
-- Task execution.
-- Delegation.
-- Quality assurance.
-- Evidence.
-- Completion tracking.
-
-Workers can be selected and spawned according to the requirements of individual work stages.
-
-This supports an on-demand specialist workforce instead of requiring every agent to remain continuously active.
-
-## 📊 Business Intelligence & Operational Oversight
-
-An autonomous organization needs visibility into its own performance.
-
-The business infrastructure is intended to support monitoring across departments, workers, projects, and customers.
-
-Relevant operational information includes:
-
-- Work completed.
-- Work awaiting execution.
-- Active projects.
-- Customer activity.
-- Worker assignments.
-- Department performance.
-- Operational bottlenecks.
-- Outstanding approvals.
-- Financial activity.
-- Quality assurance results.
-- Evidence and audit records.
-
-The purpose is to give human operators visibility into the organization without requiring them to inspect every individual agent conversation.
-
-## 🌐 External Business Integrations
-
-Vampire Palace is designed to accommodate integrations with external business systems.
-
-The broader integration architecture can connect to:
-
-- APIs and web services.
-- Databases.
-- Email systems.
-- Calendar systems.
-- File storage.
-- Git repositories.
-- Development and deployment environments.
-- Monitoring systems.
-- External business tools.
-- Payment and financial services, where supported.
-
-These integrations should be permission-aware and operate through explicitly configured interfaces.
+The intended integration architecture can connect APIs, databases, email, calendars, file storage, Git repositories, development and deployment environments, monitoring systems, and external business tools. Integrations should be permission-aware and explicitly configured.
 
 ---
 
-# 🏢 The Autonomous Corporation
+## The autonomous corporation
 
-The ultimate business application is an AI-operated corporation.
-
-Instead of treating CRM, marketing, sales, finance, projects, procurement, and customer service as disconnected applications, the objective is to connect them through a shared organizational infrastructure.
-
-For example:
+The larger objective is to connect CRM, marketing, sales, finance, projects, procurement, and customer service through shared organizational infrastructure.
 
 ```text
                     CORPORATION
@@ -430,7 +280,7 @@ For example:
                          |
           +--------------+--------------+
           |              |              |
-         CRM           FINANCE        OPERATIONS
+         CRM           FINANCE       OPERATIONS
           |              |              |
        Prospects       Treasury       Projects
        Customers       Budgets        Departments
@@ -444,7 +294,7 @@ For example:
                          |
                   KNOWLEDGE & MEMORY
                          |
-                  VAMPIRE PALACE
+                   BUSINESS PALACE
 ```
 
 A potential business workflow:
@@ -462,139 +312,64 @@ A potential business workflow:
 11. Financial records are updated.
 12. The customer relationship and project history remain accessible for future work.
 
-This is the larger objective: an interconnected autonomous business environment in which intelligence, knowledge, people, processes, and operational records work together.
-
-
-
-
-
-
-
-# 🏰 Vampire Palace
-### Cognitive Infrastructure & Context Orchestration for Autonomous AI
-
-**Give AI agents a world they can remember, understand, and operate within.**
-
-Vampire Palace is a modular cognitive infrastructure and orchestration layer designed to extend Large Language Models (LLMs) and autonomous AI agents with structured context, persistent knowledge access, memory integration, and interconnected workflows.
-
-It provides an additional layer between the language model and the environment in which an agent operates.
-
-Rather than replacing existing agent frameworks, LLMs, or graphical interfaces, Vampire Palace is designed to work alongside them, providing infrastructure that helps AI systems maintain continuity, access relevant information, and operate within increasingly complex autonomous environments.
-
-The goal is to move beyond isolated AI conversations toward persistent, interconnected AI ecosystems.
-
 ---
 
-## 🧠 The Problem
+## Cognitive infrastructure
 
-Modern AI models are remarkably capable, but autonomous AI systems still face several architectural challenges.
+Business Palace is also intended as a modular cognitive infrastructure and orchestration layer for LLMs and autonomous agents.
 
-- **Context fragmentation:** Important information becomes separated across conversations, tasks, files, and agents.
-- **Memory limitations:** Agents may fail to retrieve or reuse information they previously encountered.
-- **Knowledge fragmentation:** Existing knowledge and resources are frequently scattered across disconnected systems.
-- **Continuity problems:** Agents can lose track of previous work, decisions, and established context.
-- **Scaling complexity:** As the number of agents, tools, and workflows increases, coordinating their interactions becomes harder.
-- **Repeated discovery:** Agents may unnecessarily rediscover information or repeat work that has already been completed.
+### The problem
 
-Increasing the intelligence of an underlying model does not automatically solve these architectural problems.
+Autonomous AI systems face several architectural challenges:
 
-An autonomous agent needs more than a capable language model. It needs an environment, access to knowledge, continuity, and infrastructure.
+- **Context fragmentation:** information is separated across conversations, tasks, files, and agents.
+- **Memory limitations:** agents may fail to retrieve information they previously encountered.
+- **Knowledge fragmentation:** resources are scattered across disconnected systems.
+- **Continuity problems:** agents lose track of previous work and decisions.
+- **Scaling complexity:** coordinating more agents, tools, and workflows becomes harder.
+- **Repeated discovery:** agents may rediscover information or repeat completed work.
 
-**Vampire Palace is designed to provide that additional layer.**
+A more capable model does not automatically solve these architectural problems. Agents also need an environment, access to knowledge, continuity, and infrastructure.
 
----
+### Core design principles
 
-## 🏛️ What Is Vampire Palace?
+1. **Context before reasoning** — supply relevant information when it is needed.
+2. **Persistent knowledge** — make established information available beyond one conversation.
+3. **Model independence** — avoid depending on one LLM provider.
+4. **Autonomous ecosystems** — let specialized agents operate within a shared information environment.
+5. **Interface independence** — support terminal, API, graphical, and other interfaces.
 
-Vampire Palace is an extensible cognitive infrastructure layer for AI systems.
+## Architecture
 
-It is designed to provide LLMs and agents with additional capabilities through integration hooks and supporting infrastructure.
-
-Its architectural focus includes:
-
-| Component | Purpose |
-|---|---|
-| Context orchestration | Supplies relevant information to models. |
-| Memory integration | Makes previously established information accessible. |
-| Knowledge access | Connects models to existing knowledge resources. |
-| LLM integration | Provides hooks into model interactions. |
-| Agent infrastructure | Supports integration into autonomous agent environments. |
-| Continuity | Helps preserve context across tasks and interactions. |
-| Extensibility | Allows integration with different models and agent frameworks. |
-
-Vampire Palace is not intended to be another standalone chatbot.
-
-It is intended to become infrastructure that other AI systems can use.
-
----
-
-## ⚙️ Core Design Principles
-
-### 1. Context Before Reasoning
-
-An LLM can only make effective use of information that is available to it.
-
-Vampire Palace is designed to make relevant context accessible during model interactions, reducing the need for agents to rediscover information or operate without important background knowledge.
-
-### 2. Persistent Knowledge
-
-Important information should not disappear simply because a conversation or task has ended.
-
-Agents should be able to retrieve relevant information from previously established knowledge and use it in subsequent work.
-
-### 3. Model Independence
-
-The infrastructure should not depend on one specific LLM provider.
-
-Vampire Palace is intended to support integration with different models and agent architectures.
-
-### 4. Autonomous Ecosystems
-
-The long-term objective is to support environments where specialized agents can operate within a shared information ecosystem.
-
-Different agents may have different responsibilities, knowledge requirements, and tools while benefiting from common infrastructure.
-
-### 5. Interface Independence
-
-The cognitive infrastructure should not be tied to one graphical interface.
-
-Agents should be able to use Vampire Palace regardless of whether they operate through a terminal, an API, a graphical office, or another interface.
-
----
-
-## 🧩 Architecture
-
-Vampire Palace is designed as an intermediate infrastructure layer connecting AI models, agent runtimes, knowledge resources, and external interfaces.
-
-Conceptually:
+Business Palace is conceived as an intermediate infrastructure layer connecting AI models, agent runtimes, knowledge resources, and external interfaces.
 
 ```text
               HUMAN / OPERATOR
                      |
                      v
           GRAPHICAL INTERFACES
-          Smallville / Other GUIs
+           Palace / Other GUIs
                      |
                      v
-             AGENT RUNTIME
+              AGENT RUNTIME
           Hermes / Other Frameworks
                      |
                      v
-          +----------------------+
-          |    VAMPIRE PALACE    |
-          |                      |
-          | Context Orchestration|
-          | Memory Integration   |
-          | Knowledge Access     |
-          | LLM Hooks            |
+          +-----------------------+
+          |     BUSINESS PALACE  |
+          |                       |
+          | Context Orchestration |
+          | Memory Integration    |
+          | Knowledge Access      |
+          | LLM Integration Hooks |
           | Agent Infrastructure |
-          +----------------------+
+          +-----------------------+
                      |
           +----------+----------+
           |          |          |
           v          v          v
-       KNOWLEDGE   MEMORY     EXTERNAL
-       RESOURCES   SYSTEMS    TOOLS
+       KNOWLEDGE   MEMORY    EXTERNAL
+       RESOURCES   SYSTEMS   TOOLS
                      |
                      v
                 LLM PROVIDERS
@@ -602,102 +377,38 @@ Conceptually:
 
 This is a conceptual architecture, not a claim that every integration is currently implemented.
 
-### Architectural Separation
+### Architectural separation
 
-Vampire Palace separates several responsibilities that are frequently combined inside individual agent applications.
+- **LLM:** reasoning and language generation.
+- **Agent runtime:** execution and tool use.
+- **Business Palace:** supporting cognitive and business infrastructure.
+- **Graphical interface:** visualization and human interaction.
+- **External systems:** data, services, and operational capabilities.
 
-- The LLM provides reasoning and language generation.
-- The agent runtime manages execution and tool use.
-- Vampire Palace provides additional cognitive infrastructure.
-- The graphical interface provides visualization and human interaction.
-- External systems provide data, services, and operational capabilities.
+### Intended capabilities
 
-This separation makes it possible to evolve each component independently.
+| Capability | Purpose |
+|---|---|
+| Context orchestration | Supply relevant information to models |
+| Memory integration | Make previously established information accessible |
+| Knowledge access | Connect to existing knowledge resources |
+| LLM integration | Provide hooks into model interactions |
+| Agent infrastructure | Support autonomous agent environments |
+| Continuity | Preserve useful context across tasks |
+| Extensibility | Integrate different models and agent frameworks |
 
----
+### Multi-agent environments
 
-## 🧠 Intended Capabilities
-
-### Context Orchestration
-
-Context is one of the most important resources in an AI system.
-
-Vampire Palace is designed to help manage the information supplied to LLMs during their interactions.
-
-Potential applications include:
-
-- Supplying relevant background information.
-- Providing task-specific context.
-- Incorporating established knowledge into model interactions.
-- Supporting context across multiple stages of work.
-- Reducing unnecessary repetition.
-- Connecting model interactions to a larger information environment.
-
-### Memory Integration
-
-Memory is essential for persistent autonomous systems.
-
-Vampire Palace is designed around the idea that agents should have access to information beyond their immediate conversation.
-
-This includes the ability to build on previously established information rather than repeatedly starting from zero.
-
-### Knowledge Infrastructure
-
-Autonomous agents frequently work with large collections of files, documents, databases, and other information resources.
-
-A useful cognitive infrastructure layer should make these resources accessible without requiring every agent to independently rediscover them.
-
-### LLM Hooks
-
-Vampire Palace uses an integration-oriented approach to interacting with LLM systems.
-
-Hooks provide an architectural opportunity to introduce additional context and supporting logic into model interactions.
-
-This makes it possible to extend existing AI systems without necessarily replacing their underlying execution frameworks.
-
-### Multi-Agent Integration
-
-A larger autonomous environment may contain hundreds or thousands of specialized agents.
-
-These agents may have different responsibilities, tools, and knowledge requirements.
-
-Vampire Palace is intended to provide infrastructure that can support such environments.
-
-The long-term objective is to make context and knowledge available across interconnected agent systems.
-
----
-
-## 🏰 Vampire Palace and Autonomous AI Organizations
-
-One of the larger applications of Vampire Palace is supporting autonomous AI organizations.
-
-Imagine an environment containing:
-
-- Research agents.
-- Development agents.
-- Marketing agents.
-- Administrative agents.
-- Analysts.
-- Project managers.
-- Specialized task workers.
-- Supervisory agents.
-
-Each agent performs specialized work, but the organization operates within a larger shared environment.
-
-The infrastructure should help these agents maintain continuity and access relevant information.
-
-This creates the foundation for an AI organization rather than a collection of disconnected AI conversations.
-
-### Example Environment
+A larger organization may contain research, development, marketing, administration, analysis, project management, and supervisory agents. Each agent can have specialized responsibilities while operating within a shared information environment.
 
 ```text
                     AI ORGANIZATION
                           |
-                 VAMPIRE PALACE
+                   BUSINESS PALACE
                           |
           +---------------+---------------+
           |               |               |
-       RESEARCH        DEVELOPMENT      OPERATIONS
+       RESEARCH       DEVELOPMENT     OPERATIONS
           |               |               |
        Analysts         Engineers       Managers
        Researchers      Testers         Coordinators
@@ -710,86 +421,54 @@ This creates the foundation for an AI organization rather than a collection of d
                   PERSISTENT CONTEXT
 ```
 
-This is an intended application of the architecture, not a requirement for using Vampire Palace.
-
----
-
-## 🖥️ Integration With Existing AI Systems
-
-Vampire Palace is intended to complement existing AI software rather than replace it.
+### Integration with existing AI systems
 
 Potential integration environments include:
 
 | System | Integration purpose |
 |---|---|
-| Hermes Agent | Context and cognitive infrastructure for autonomous agents. |
-| Smallville | Support for agents operating within a graphical simulated environment. |
-| Custom LLM applications | Additional context and knowledge infrastructure. |
-| CLI agents | Support for persistent context across terminal-based workflows. |
-| Multi-agent systems | Shared infrastructure for interconnected agents. |
-| Custom orchestration systems | An extensible layer between models and their operating environments. |
+| Hermes Agent | Context and cognitive infrastructure for autonomous agents |
+| Smallville-style environments | Support for agents operating in graphical environments |
+| Custom LLM applications | Additional context and knowledge infrastructure |
+| CLI agents | Persistent context across terminal workflows |
+| Multi-agent systems | Shared infrastructure for interconnected agents |
+| Custom orchestration systems | An extensible layer between models and their environments |
 
-Integrations depend on the available interfaces and implementation.
-
----
-
-## 🎯 Project Vision
-
-The long-term vision for Vampire Palace is to contribute to a different architecture for autonomous AI.
-
-Instead of treating every agent as an isolated intelligence, we can build environments in which agents operate with persistent knowledge, contextual awareness, and continuity.
-
-This means moving toward systems where:
-
-1. Agents can access relevant information from previous work.
-2. Knowledge can remain useful beyond individual conversations.
-3. Specialized agents can operate within interconnected environments.
-4. AI applications can share supporting cognitive infrastructure.
-5. Human operators can interact with complex AI ecosystems through different interfaces.
-
-The objective is not simply to make individual AI models smarter.
-
-It is to build better environments in which AI systems can operate.
+Integrations depend on available interfaces and implementation.
 
 ---
 
-## 🛠️ Installation
+## Installation
 
-Installation instructions will depend on the current implementation and supported integration methods.
+The repository's installation instructions should be updated as implementation and dependencies are finalized.
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/vampire-palace.git
-cd vampire-palace
+git clone https://github.com/theskainet/Business-Palace.git
+cd Business-Palace
 ```
 
-Install dependencies according to the project configuration.
+Install dependencies according to the project configuration and documentation.
 
-For current setup instructions, refer to the installation documentation and configuration files included in the repository.
-
----
-
-## 🚀 Getting Started
+## Getting started
 
 The intended integration workflow is:
 
-1. Install Vampire Palace.
+1. Obtain the project and inspect its current configuration.
 2. Configure the required LLM or agent integration.
-3. Configure the relevant context and knowledge resources.
-4. Connect the integration hooks to the agent runtime.
-5. Run an agent and verify that the additional infrastructure is available during its interactions.
+3. Configure relevant context and knowledge resources.
+4. Connect integration hooks to the agent runtime.
+5. Run an agent and verify that the supporting infrastructure is available during its interactions.
 
-Refer to the project documentation for implementation-specific instructions.
+Refer to the repository's implementation and configuration files for current setup details.
 
----
+## Roadmap
 
-## 🔭 Roadmap
-
-The following represents the broader development direction.
+The following is the broader development direction. Update the status markers to match the actual implementation.
 
 - [x] Establish an LLM integration and hook architecture.
-- [x] Develop the Vampire Palace infrastructure concept.
+- [x] Develop the Business Palace infrastructure concept.
 - [ ] Expand context orchestration capabilities.
 - [ ] Improve persistent memory and knowledge retrieval.
 - [ ] Expand agent framework integrations.
@@ -799,50 +478,30 @@ The following represents the broader development direction.
 - [ ] Develop more sophisticated autonomous organization support.
 - [ ] Expand compatibility with additional LLM providers and agent environments.
 
-*Roadmap items should be updated to reflect actual implementation status.*
-
----
-
-## 🤝 Contributing
+## Contributing
 
 Contributions, integrations, architectural suggestions, and experimentation are welcome.
 
-Areas of particular interest include:
+Areas of interest include:
 
-- LLM integration.
-- Context engineering.
-- Memory architectures.
-- Knowledge retrieval.
-- Autonomous agent infrastructure.
-- Multi-agent systems.
-- Orchestration architecture.
-- Observability and debugging.
-- Cross-framework compatibility.
+- LLM integration
+- Context engineering
+- Memory architectures
+- Knowledge retrieval
+- Autonomous agent infrastructure
+- Multi-agent systems
+- Orchestration architecture
+- Observability and debugging
+- Cross-framework compatibility
 
-The goal is to develop infrastructure that can support increasingly sophisticated autonomous AI systems.
+## License
 
----
-
-## 📜 License
-
-See the repository's LICENSE file for licensing terms.
+See the repository's `LICENSE` file for licensing terms.
 
 ---
 
-## 🏰 Final Thought
+## Final thought
 
-**An AI agent should not exist only within the boundaries of a conversation.**
+**Not another chatbot. Not another language model. A foundation for interconnected autonomous intelligence.**
 
-It should have access to knowledge, continuity, context, and an environment in which it can operate.
-
-Vampire Palace is an attempt to build that infrastructure.
-
-Not another chatbot.
-
-Not another language model.
-
-A foundation for interconnected autonomous intelligence.
-
----
-
-**Vampire Palace — Give intelligence a place to live.**
+Business Palace — give intelligence a place to live.

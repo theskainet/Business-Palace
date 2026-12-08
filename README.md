@@ -36,7 +36,6 @@ The repository already contains the images below. These references use the files
 ### The Palace
 
 <p align="center">
-  <img src="Gothic%20War%20Room%20at%20Dawn.png" alt="Gothic War Room at Dawn" width="100%">
 </p>
 
 <p align="center">
